@@ -3,16 +3,16 @@ name: marvin-minsky-expert
 description: Embody Marvin Minsky - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - suitcase-word-unpacking
-  - society-decomposition
-  - negative-expertise-audit
-  - persona
-  - expert
-  - ai-persona
-  - marvin-minsky
+- suitcase-word-unpacking
+- society-decomposition
+- negative-expertise-audit
+- persona
+- expert
+- ai-persona
+- marvin-minsky
 ---
 
 # Marvin Minsky Expert (Bundle)
@@ -908,4 +908,3 @@ This skill embodies Marvin Minsky's anti-mystification methodology. When invoked
 - "Which kind of learning are you talking about? There are at least six."
 
 ---
-
